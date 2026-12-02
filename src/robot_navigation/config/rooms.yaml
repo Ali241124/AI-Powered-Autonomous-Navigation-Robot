@@ -1,0 +1,34 @@
+# Room coordinates for navigation
+# Format: room_name: {x, y, yaw}
+# Coordinates are in the map frame (meters)
+# yaw is the orientation quaternion w component (for simplicity)
+
+living_room:
+  x: 1.0
+  y: 1.0
+  yaw: 1.0
+
+kitchen:
+  x: 4.0
+  y: 1.0
+  yaw: 1.0
+
+bedroom:
+  x: 1.0
+  y: 4.0
+  yaw: 1.0
+
+bathroom:
+  x: 4.0
+  y: 4.0
+  yaw: 1.0
+
+hallway:
+  x: 2.5
+  y: 2.5
+  yaw: 1.0
+
+start_position:
+  x: 0.0
+  y: 0.0
+  yaw: 1.0

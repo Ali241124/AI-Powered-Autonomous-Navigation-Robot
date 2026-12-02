@@ -1,0 +1,5 @@
+# Service to navigate to a specific pose
+geometry_msgs/PoseStamped target_pose
+---
+bool success
+string message

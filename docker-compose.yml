@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  ros2_robot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ai-navigation-robot:humble
+    container_name: robot_navigation_container
+    environment:
+      - DISPLAY=${DISPLAY}
+      - QT_X11_NO_MITSHM=1
+      - ROS_DOMAIN_ID=30
+      - TURTLEBOT3_MODEL=waffle
+    volumes:
+      - ./src:/ros2_ws/src
+      - /tmp/.X11-unix:/tmp/.X11-unix:ro
+    network_mode: host
+    ipc: host
+    privileged: true
+    command: bash -c "source /opt/ros/humble/setup.bash && sleep infinity"
