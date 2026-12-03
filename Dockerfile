@@ -8,6 +8,8 @@ RUN apt-get update && apt-get install -y \
     ros-humble-slam-toolbox \
     python3-colcon-common-extensions \
     python3-pip \
+    python3-flask \
+    python3-flask-cors \
     git \
     nano \
     && rm -rf /var/lib/apt/lists/*

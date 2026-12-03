@@ -3,7 +3,7 @@
 <package format="3">
   <name>navigation_dashboard</name>
   <version>0.1.0</version>
-  <description>Web-based dashboard for monitoring robot navigation</description>
+  <description>Web-based dashboard for monitoring robot navigation status and sending commands</description>
   <maintainer email="ah627@example.com">Ahmed</maintainer>
   <license>MIT</license>
 
@@ -13,9 +13,7 @@
   <depend>rclpy</depend>
   <depend>robot_nav_msgs</depend>
   <depend>std_msgs</depend>
-  <depend>geometry_msgs</depend>
-  <exec_depend>python3-flask</exec_depend>
-  <exec_depend>python3-flask-cors</exec_depend>
+  <depend>ament_index_cpp</depend>
 
   <test_depend>ament_lint_auto</test_depend>
   <test_depend>ament_lint_common</test_depend>
